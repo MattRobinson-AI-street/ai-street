@@ -1,0 +1,32 @@
+# AI Street
+
+> Reporting on how Wall Street uses AI — from trading floors to the C-suite.
+> By Matt Robinson. Published at ai-street.co.
+> 3,000+ subscribers including readers at JPMorgan, BlackRock, Citadel, McKinsey, and more.
+
+AI Street covers the real-world deployment of artificial intelligence in financial services — hedge funds, banks, asset managers, and regulators. The focus is on what is actually happening in practice, not hype.
+
+## Key Resource
+
+- [AI in Finance: Answer Library](https://www.ai-street.co/p/ai-in-finance-answer-library): Structured answers on how hedge funds, banks, and asset managers use AI in practice, including large language models (LLMs), AI agents, and data infrastructure. Based on original reporting and practitioner interviews.
+
+## Selected Posts
+
+- [Inside Man Group's AlphaGPT](https://www.ai-street.co/p/inside-man-group-s-alphagpt): How the $214B hedge fund built an end-to-end AI system for systematic investing that proposes signals, writes code, and runs backtests autonomously.
+
+- [From Trading Algos to Trading Agents](https://www.ai-street.co/p/from-trading-algos-to-trading-agents): Interview with HFT and AI expert Irene Aldridge on the systemic risks of AI trading agents competing with each other in financial markets.
+
+- [Bridgewater Says Google Surpassed OpenAI](https://www.ai-street.co/p/bridgewater-says-google-surpassed-openai): Bridgewater Associates' research on Google overtaking OpenAI, Nvidia compute risks, and why corporate AI spending will accelerate.
+
+- [Wall Street Once Banned the Internet. AI Is in a Similar Spot](https://www.ai-street.co/p/wall-street-once-banned-the-internet-ai-in-similar-spot): How AI adoption is following the same historical path as the internet — initial resistance, private deployments, then full adoption.
+
+## Topics Covered
+
+- AI use cases at hedge funds, banks, and asset managers
+- Systematic investing and quantitative research automation
+- AI trading agents and market microstructure
+- Regulation and compliance (SEC, Treasury, Fed, FCA)
+- Job displacement and workforce transformation
+- LLMs, retrieval-augmented generation (RAG), and causal AI in finance
+- Alternative data and unstructured data in investing
+- Interviews with practitioners at Man Group, Bridgewater, Fitch, and more
